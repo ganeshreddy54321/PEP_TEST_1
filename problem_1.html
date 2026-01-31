@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="test">
+</head>
+<body>
+    <div id="container">
+
+    </div>
+
+    <script>
+        let div1=document.getElementById("container");
+        let child=document.createElement("ul");
+        div1.appendChild(child);
+        let ul=document.querySelector("ul");
+        ul.innerHTML="<li>ganesh-10</li> <li>jashwanth-10</li> <li>reddy-10</li>";
+
+        let backli=document.querySelectorAll("li");
+        backli[0].style.backgroundColor="red";
+        backli[1].style.backgroundColor="blue";
+        backli[2].style.backgroundColor="green";
+
+    </script>
+</body>
+</html>

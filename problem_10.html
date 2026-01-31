@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f2f4f8;
+        }
+
+        .profile-card {
+            background: #ffffff;
+            width: 320px;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+        }
+
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #4f46e5;
+            margin-bottom: 15px;
+        }
+
+        .profile-name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .profile-bio {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .profile-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .info-item {
+            flex: 1;
+        }
+
+        .info-item h3 {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .info-item p {
+            font-size: 12px;
+            color: #777;
+        }
+
+        .follow-btn {
+            background: #4f46e5;
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        .follow-btn:hover {
+            background: #3730a3;
+            transform: scale(1.05);
+        }
+
+    
+        @media (max-width: 400px) {
+            .profile-card {
+                width: 90%;
+            }
+
+            .profile-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="problem_10.png" class="profile-img">
+
+        <h2 class="profile-name">Puttur Ganesh Reddy</h2>
+        <p class="profile-bio">Web Developer and Data Analyst</p>
+
+        <div class="profile-info">
+            <div class="info-item">
+                <h3>120</h3>
+                <p>Posts</p>
+            </div>
+            <div class="info-item">
+                <h3>5.4K</h3>
+                <p>Followers</p>
+            </div>
+            <div class="info-item">
+                <h3>300</h3>
+                <p>Following</p>
+            </div>
+        </div>
+
+        <button class="follow-btn">Follow</button>
+    </div>
+
+</body>
+</html>

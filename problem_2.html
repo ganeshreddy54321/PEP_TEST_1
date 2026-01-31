@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="load()">
+    <h1 id="heading">
+
+    </h1>
+
+    <script>
+        let head=document.getElementById("heading");
+        head.textContent="solving problem 2";
+        head.style.color="red";
+        head.style.backgroundColor="blue";
+        head.style.textAlign="center";
+        head.classList.add("main-heading");
+
+        function load(){
+            let lo=document.getElementById("heading");
+            lo.textContent="Welcome to JavaScript DOM Manipulation";
+        }
+    </script>
+</body>
+</html>
